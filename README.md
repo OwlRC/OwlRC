@@ -1,127 +1,152 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Felipe Melo, OwlRC. IT Support, Networking and Security Monitoring." src="./assets/banner-dark.svg" width="100%">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=39D353&center=true&vCenter=true&random=false&width=700&lines=Hey+%F0%9F%A6%89+I'm+OwlRC+%7C;Red+Team+%7C+Cybersecurity+Student+%40+WGU;The+owl+watches+in+silence.;No+one+sees+it+coming." alt="Typing SVG" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/fssmelo"><img src="https://img.shields.io/badge/LinkedIn-fssmelo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://tryhackme.com/p/OwlRC"><img src="https://img.shields.io/badge/TryHackMe-Top_1%25-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+  <a href="https://www.credly.com/users/felipe-melo.bc1ccc6f/badges"><img src="https://img.shields.io/badge/Credly-8_badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"></a>
+</p>
 
-</div>
+<p align="center"><em>Most owls hunt at night. This one keeps watch.</em><br>
+<sub>Felipe Melo by name · <code>OwlRC</code> on TryHackMe, Hack The Box and GitHub</sub></p>
 
 ---
 
-```bash
-┌──(OwlRC㉿kali)-[~]
-└─$ cat about.txt
+## 📟 Open ticket
 
-  Name     : Felipe Melo
-  Role     : Cybersecurity Student → Red Team
-  Degree   : B.S. Cybersecurity & Information Assurance @ WGU
-  Focus    : Offensive Security | Physical Access | WiFi Hacking
-  Status   : Actively hunting IT positions
+```yaml
+ticket:    OWL-0001
+subject:   "Looking for an IT pro who already speaks 'user'"
+status:    🟢 OPEN TO WORK
+priority:  high
+location:  Southwest Florida  ·  remote
+roles:     [IT Support, Help Desk, Enterprise App Support, Systems, Network]
+languages: [English, Português, Español]
+
+description: >
+  Started on an enterprise service desk at BRF S.A., resolving Tier 1/Tier 2
+  incidents for users across several countries: SAP ERP errors, Active Directory
+  access, Citrix remote sessions, Outlook, hardware. Spent the next years leading
+  field operations in construction, where every day is triage, escalation and
+  follow-through. Now back in IT full time, with fresh CompTIA certs, a WGU
+  cybersecurity degree underway, and a home lab I break on purpose.
+
+resolution: "Hire OwlRC 🦉"
 ```
 
 ---
 
-## ⚔️ Red Team Arsenal
+## 🧾 Case history
 
-| Category | Tools |
-|---|---|
-| 📡 **Wireless** | Hak5 WiFi Pineapple Mark VII · NANO · Pwnagotchi |
-| 🔌 **Physical Access** | O.MG Elite Cable · O.MG Plug · O.MG Cable |
-| ⌨️ **Keystroke** | Hak5 USB Rubber Ducky |
-| 📻 **RF / NFC / RFID** | Flipper Zero + ESP32 · Proxmark3 Easy |
-| 💻 **Platform** | Kali Linux · Windows · VMware |
-| 🛡️ **Defense** | Wazuh SIEM |
-
----
-
-## 📌 Featured Projects
-
-### 🛡️ [StealthStack — Silent Attack](https://github.com/OwlRC/stealthstack)
-> One-command VPN + Tor anonymity stack for Kali Linux
-
-Activates and verifies a full **VPN → Tor → Internet** stack with live ✅ checklist of every layer.
-
-```bash
-$ stealthon
-✅ Timezone set to: UTC
-✅ Tor service is running
-✅ Tor listening on port 0000
-✅ VPN is active — 0.0.0.0
-✅ Tor routing working — 0.0.0.0
-✅ Tor identity confirmed by torproject.org
-✅ DNS resolving through Tor — location: NL
-✅ Proxychains configured correctly
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-✅ STEALTH STACK FULLY ACTIVE
-```
-
-`bash` · `kali-linux` · `tor` · `vpn` · `proxychains` · `opsec` · `red-team`
-
----
-
-### 🧠 [THM Writeups](https://github.com/OwlRC/thm-writeups)
-> 47 completed TryHackMe rooms documented — Easy → Hard
-
-Active Directory · Web Exploitation · OSINT · AI Security · WiFi Hacking · Physical Access
-
----
-
-### 📡 [Security Cheatsheets](https://github.com/OwlRC/security-cheatsheets)
-> Field reference for red team operations
-
-WiFi Hacking · Nmap · Hashcat · Flipper Zero · Proxmark3 · DuckyScript · Reverse Shells
-
----
-
-## 🛠️ Tech Stack
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![OwlRC's GitHub Stats](https://github-readme-stats.vercel.app/api?username=OwlRC&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=OwlRC&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=OwlRC&theme=dark&hide_border=true&background=0d1117&ring=39d353&fire=39d353&currStreakLabel=39d353)
-
-</div>
-
----
-
-## 🎯 2026 Roadmap
-
-```
-[✅] Google IT Support Certificate
-[✅] StealthStack — VPN+Tor automation tool
-[✅] 47 TryHackMe rooms completed
-[✅] CompTIA A+
-[🔄] B.S. Cybersecurity @ WGU — in progress
-[🔄] CompTIA Network+ — in progress
-[🔄] CompTIA Security+ — in progress
-[⏳] PNPT — Practical Network Penetration Tester
-[⏳] eJPT — eLearnSecurity Junior Penetration Tester
-[⏳] OSCP — Offensive Security Certified Professional
+```mermaid
+flowchart LR
+    A["🏢 2011–2012<br/>Service Desk Analyst<br/>BRF S.A.<br/><sub>SAP · AD · Citrix · Tier 1/2</sub>"]
+    --> B["🏗️ 2022–present<br/>Operations leadership<br/>Construction<br/><sub>triage · vendors · escalation</sub>"]
+    --> C["📜 2026<br/>Back to IT<br/>A+ · Network+ · CIOS<br/><sub>Google IT Support · TryHackMe top 1%, 232 rooms</sub>"]
+    --> D["🎓 2027<br/>B.S. Cybersecurity<br/>WGU<br/><sub>Security+ next</sub>"]
 ```
 
 ---
 
-<div align="center">
+## 🔭 Night watch: projects
 
-*"The owl watches in silence. No one sees it coming."*
+Every lab is written up like a real ticket: **symptom → diagnosis → fix → lesson learned**, with screenshots.
 
-**[![LinkedIn](https://img.shields.io/badge/LinkedIn-fssmelo-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fssmelo)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-OwlRC-red?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/OwlRC)**
+| | Project | What it proves | Stack | Status |
+|---|---|---|---|---|
+| 🛡️ | **Wazuh SIEM + Sysmon** | I can collect endpoint logs, write detection rules and investigate alerts | Wazuh · Sysmon · Windows · Linux | 📝 Writing up |
+| 🖥️ | **Active Directory help desk** | I can run the tickets a service desk sees every day: lockouts, resets, access, GPOs | Windows Server · AD DS · GPO · NTFS | 🔜 Planned |
+| 🌐 | **Network break/fix** | I can find why "the internet is down" with a method, not guesses | DNS · DHCP · TCP/IP · Wireshark | 🔜 Planned |
+| 💾 | **Backup & recovery** | I can prove a backup works by restoring it | Windows Server Backup · Linux | 🔜 Planned |
+| 🧠 | **[TryHackMe learning notes](https://github.com/OwlRC/tryhackme-learning-notes)** | 232 rooms · 7 learning paths · 35 badges · top 1%, turned into concept notes | Linux · Windows · AD · web · AI security | ✅ Ongoing |
 
-**by OwlRC 🦉**
 
-</div>
+---
+
+## 🏠 The nest: home lab
+
+```mermaid
+flowchart LR
+    subgraph LAB["🏠 OwlRC home lab · VMware"]
+        W["🪟 Windows 10/11<br/>endpoints + Sysmon"]
+        L["🐧 Linux<br/>endpoints"]
+        S["🗄️ Windows Server<br/>AD DS · DNS · DHCP"]
+    end
+    W -- logs --> Z["🛡️ Wazuh<br/>SIEM manager"]
+    L -- logs --> Z
+    S -. logs .-> Z
+    Z --> A["🚨 Alerts &<br/>custom rules"]
+    classDef planned stroke-dasharray: 5 5;
+    class S planned;
+```
+
+<sub>Dashed = being built.</sub>
+
+---
+
+## 🧰 Toolbox
+
+<details>
+<summary><b>Support & ITSM</b>: Tier 1/Tier 2, triage, SLAs, root-cause analysis, knowledge base</summary>
+<br>
+Ticket triage and escalation · SLA management · incident management · root-cause analysis · knowledge base writing · remote support · trilingual user support
+</details>
+
+<details>
+<summary><b>Enterprise apps & identity</b>: SAP ERP, Active Directory, Citrix, Exchange</summary>
+<br>
+SAP ERP functional support and user permissions · Active Directory accounts, groups, unlocks and resets · Citrix remote access and virtualization · Exchange/Outlook
+</details>
+
+<details>
+<summary><b>Systems & networking</b>: Windows, Windows Server, Linux, TCP/IP, DNS, DHCP</summary>
+<br>
+Windows 10/11 · Windows Server · Linux · VMware · imaging and deployment · TCP/IP · DNS · DHCP · VPN · LAN/WAN · Wireshark · Nmap
+</details>
+
+<details>
+<summary><b>Security</b>: Wazuh, Sysmon, log analysis, hands-on labs</summary>
+<br>
+Wazuh SIEM · Sysmon · custom detection rules · log review · 232 TryHackMe rooms and 7 learning paths (including Jr Penetration Tester, Web Fundamentals and AI Security) plus Hack The Box labs
+</details>
+
+---
+
+## 🎖️ Certifications
+
+All verifiable on [Credly](https://www.credly.com/users/felipe-melo.bc1ccc6f/badges).
+
+| Certification | Issuer | Earned |
+|---|---|---|
+| [CompTIA Network+ ce](https://www.credly.com/badges/d6c215c6-cf62-4ff2-a768-ec684d3b9e40/public_url) | CompTIA | Dec 2026 |
+| [CompTIA IT Operations Specialist (CIOS)](https://www.credly.com/badges/395e75d0-35cd-4fe1-aa17-ad0d115f9a5d/public_url) | CompTIA | Dec 2026 |
+| [CompTIA A+ ce](https://www.credly.com/badges/aeb46328-1ee4-46bd-a2f3-d1562fb7b43f/public_url) | CompTIA | Oct 2026 |
+| [AI Security Level 1 (AI1)](https://www.credly.com/badges/d479f359-d98c-4d18-9bf3-717a473c4e21/public_url) | TryHackMe | Jul 2026 |
+| [Google IT Support Professional Certificate](https://www.credly.com/badges/c14af056-34b8-4f08-86c4-d3b9e2ae5cf7/public_url) | Google / Coursera | Jun 2026 |
+| [Introduction to IT](https://www.credly.com/badges/f24124bd-b01b-4749-84c2-bc95ee1ea876/public_url) | WGU | Jun 2026 |
+| [Cyber Security 101 (SEC1)](https://www.credly.com/badges/9e90bbcb-4a0b-4cb9-84f9-e8b73bb88d9a/public_url) | TryHackMe | May 2026 |
+| [Pre Security (SEC0)](https://www.credly.com/badges/b979a552-0467-4ffe-ae24-d7df92576b42/public_url) | TryHackMe | Apr 2026 |
+| arcX Foundation Threat Intelligence Analyst | arcX | ✅ |
+| CompTIA Security+ (SY0-701) | CompTIA | 🔄 In progress |
+| B.S. Cybersecurity & Information Assurance | WGU | 🔄 Expected Aug 2027 |
+
+<sub>Also: TCM Security (Practical Help Desk, Linux 100) · NYUx (Information Security, Authentication & Access Control, Penetration Testing)</sub>
+
+---
+
+## 🌙 On shift right now
+
+- [ ] CompTIA Security+
+- [ ] Publishing the Wazuh lab write-up
+- [ ] TryHackMe SOC Level 1 path
+- [x] CompTIA A+ · Network+ · CIOS
+
+---
+
+<p align="center">
+  <sub>🦉 If it's broken, I'm probably already reading its logs.<br>
+  All security practice happens in my own lab or on authorized training platforms.</sub>
+</p>
