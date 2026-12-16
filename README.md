@@ -41,13 +41,11 @@ resolution: "Hire OwlRC 🦉"
 
 ## 🧾 Case history
 
-```mermaid
-flowchart LR
-    A["🏢 2011–2012<br/>Service Desk Analyst<br/>BRF S.A.<br/><sub>SAP · AD · Citrix · Tier 1/2</sub>"]
-    --> B["🏗️ 2022–present<br/>Operations leadership<br/>Construction<br/><sub>triage · vendors · escalation</sub>"]
-    --> C["📜 2026<br/>Back to IT<br/>A+ · Network+ · CIOS<br/><sub>Google IT Support · TryHackMe top 1%, 232 rooms</sub>"]
-    --> D["🎓 2027<br/>B.S. Cybersecurity<br/>WGU<br/><sub>Security+ next</sub>"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/career-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/career-light.svg">
+  <img alt="Career path: BRF service desk 2011-2012, construction operations 2022-present, back to IT in 2026, B.S. Cybersecurity at WGU in 2027" src="./assets/career-dark.svg" width="100%">
+</picture>
 
 ---
 
@@ -68,20 +66,11 @@ Every lab is written up like a real ticket: **symptom → diagnosis → fix → 
 
 ## 🏠 The nest: home lab
 
-```mermaid
-flowchart LR
-    subgraph LAB["🏠 OwlRC home lab · VMware"]
-        W["🪟 Windows 10/11<br/>endpoints + Sysmon"]
-        L["🐧 Linux<br/>endpoints"]
-        S["🗄️ Windows Server<br/>AD DS · DNS · DHCP"]
-    end
-    W -- logs --> Z["🛡️ Wazuh<br/>SIEM manager"]
-    L -- logs --> Z
-    S -. logs .-> Z
-    Z --> A["🚨 Alerts &<br/>custom rules"]
-    classDef planned stroke-dasharray: 5 5;
-    class S planned;
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/homelab-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/homelab-light.svg">
+  <img alt="Home lab: Windows endpoints with Sysmon, Linux endpoints and a Windows Server send logs to a Wazuh SIEM that raises alerts" src="./assets/homelab-dark.svg" width="100%">
+</picture>
 
 <sub>Dashed = being built.</sub>
 
