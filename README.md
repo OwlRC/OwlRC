@@ -23,7 +23,7 @@ subject:   "Looking for an IT pro who already speaks 'user'"
 status:    🟢 OPEN TO WORK
 priority:  high
 location:  Southwest Florida  ·  remote
-roles:     [IT Support, Help Desk, Enterprise App Support, Systems, Network]
+roles:     [IT Support, Help Desk (I/II), Service Desk, Desktop/Tech Support, Network Support, NOC, Data Center, Field IT, IT Infrastructure Tech, Jr. SysAdmin, Jr. Network Admin, Jr. SOC Analyst, Cyber Intern]
 languages: [English, Português, Español]
 
 description: >
