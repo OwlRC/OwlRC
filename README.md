@@ -120,6 +120,7 @@ The full suite of 116 automated tests passed in the production release.
 | | Project | What it proves | Stack | Status |
 |---|---|---|---|---|
 | 🗺️ | **[PentesterBR – Cybersecurity Career Map](https://pentesterbr.com)** | I can ship and secure a production web app, then troubleshoot and fix a real privacy bug | JavaScript · Web Workers · PDF.js · Cloudflare Workers · GitHub Actions | 🟢 Live in Production |
+| 🛡️ | **[StealthStack](https://github.com/OwlRC/stealthstack)** | I can enforce anonymity at the network layer: transparent VPN→Tor routing with an nftables kill switch, DNS forced through Tor, IPv6 off, and a leak test that proves it | Bash · Tor · nftables · Linux | 🟢 Live |
 | 🛡️ | **Wazuh SIEM + Sysmon** | I can collect endpoint logs, write detection rules and investigate alerts | Wazuh · Sysmon · Windows · Linux | 📝 Writing up |
 | 🖥️ | **Active Directory help desk** | I can run the tickets a service desk sees every day: lockouts, resets, access, GPOs | Windows Server · AD DS · GPO · NTFS | 🔜 Planned |
 | 🌐 | **Network break/fix** | I can find why "the internet is down" with a method, not guesses | DNS · DHCP · TCP/IP · Wireshark | 🔜 Planned |
