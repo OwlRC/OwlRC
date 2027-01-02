@@ -165,17 +165,18 @@ Windows 10/11 · Windows Server · Linux · VMware · imaging and deployment · 
 <details>
 <summary><b>Security</b>: Wazuh, Sysmon, log analysis, hands-on labs</summary>
 <br>
-Wazuh SIEM · Sysmon · custom detection rules · log review · 232 TryHackMe rooms and 7 learning paths (including Jr Penetration Tester, Web Fundamentals and AI Security) plus Hack The Box labs
+Wazuh SIEM · Sysmon · custom detection rules · log review · penetration testing (TryHackMe PT1 certified) · 232 TryHackMe rooms and 7 learning paths (including Jr Penetration Tester, Web Fundamentals and AI Security) plus Hack The Box labs
 </details>
 
 ---
 
 ## 🎖️ Certifications
 
-All verifiable on [Credly](https://www.credly.com/users/felipe-melo.bc1ccc6f/badges).
+Linked certifications are verifiable on [Credly](https://www.credly.com/users/felipe-melo.bc1ccc6f/badges).
 
 | Certification | Issuer | Earned |
 |---|---|---|
+| Junior Penetration Tester (PT1) | TryHackMe | Jan 2027 |
 | [CompTIA Network+ ce](https://www.credly.com/badges/d6c215c6-cf62-4ff2-a768-ec684d3b9e40/public_url) | CompTIA | Dec 2026 |
 | [CompTIA IT Operations Specialist (CIOS)](https://www.credly.com/badges/395e75d0-35cd-4fe1-aa17-ad0d115f9a5d/public_url) | CompTIA | Dec 2026 |
 | [CompTIA A+ ce](https://www.credly.com/badges/aeb46328-1ee4-46bd-a2f3-d1562fb7b43f/public_url) | CompTIA | Oct 2026 |
@@ -197,6 +198,7 @@ All verifiable on [Credly](https://www.credly.com/users/felipe-melo.bc1ccc6f/bad
 - [ ] CompTIA Security+
 - [ ] Publishing the Wazuh lab write-up
 - [ ] TryHackMe SOC Level 1 path
+- [x] TryHackMe Junior Penetration Tester (PT1)
 - [x] CompTIA A+ · Network+ · CIOS
 
 ---
