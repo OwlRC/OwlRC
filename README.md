@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/fssmelo"><img src="https://img.shields.io/badge/LinkedIn-fssmelo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://tryhackme.com/p/OwlRC"><img src="https://img.shields.io/badge/TryHackMe-Top_1%25-C11111?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
-  <a href="https://www.credly.com/users/felipe-melo.bc1ccc6f/badges"><img src="https://img.shields.io/badge/Credly-8_badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"></a>
+  <a href="https://www.credly.com/users/felipe-melo.bc1ccc6f/badges"><img src="https://img.shields.io/badge/Credly-9_badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"></a>
 </p>
 
 <p align="center"><em>Most owls hunt at night. This one keeps watch.</em><br>
@@ -176,7 +176,7 @@ Linked certifications are verifiable on [Credly](https://www.credly.com/users/fe
 
 | Certification | Issuer | Earned |
 |---|---|---|
-| Junior Penetration Tester (PT1) | TryHackMe | Jan 2027 |
+| [Junior Penetration Tester (PT1)](https://www.credly.com/badges/c4cfd776-36da-4574-8e13-170d385cc4ed/public_url) | TryHackMe | Jan 2027 |
 | [CompTIA Network+ ce](https://www.credly.com/badges/d6c215c6-cf62-4ff2-a768-ec684d3b9e40/public_url) | CompTIA | Dec 2026 |
 | [CompTIA IT Operations Specialist (CIOS)](https://www.credly.com/badges/395e75d0-35cd-4fe1-aa17-ad0d115f9a5d/public_url) | CompTIA | Dec 2026 |
 | [CompTIA A+ ce](https://www.credly.com/badges/aeb46328-1ee4-46bd-a2f3-d1562fb7b43f/public_url) | CompTIA | Oct 2026 |
